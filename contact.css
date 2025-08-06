@@ -1,0 +1,46 @@
+body{
+    background-image: url(contact.jpg);
+    background-repeat: no-repeat;
+    background-size: 1550px 800px;
+}
+form{
+    border:solid 1px white hidden;
+    width:500px;
+    padding-left: 10px;
+    margin-left: 100px;
+    margin-top: 50px;
+}
+h1{
+    color:white;
+    font-size: 40px;
+    text-align: center;
+    font-weight: bold;
+}
+label{
+    color:white;
+    font-size: 20px;
+    font-weight: bold;
+
+}
+input{
+    height:26px;
+    width:350px;
+    border-radius: 20px;
+
+}
+textarea{
+    width:350px;
+}
+button{
+    height:50px;
+    width:150px;
+    background-color: green;
+    font-size: 22px;
+    color:white;
+    font-weight: bold;
+    border-radius: 20px;
+
+}
+button:hover{
+    background-color: darkseagreen;
+}
